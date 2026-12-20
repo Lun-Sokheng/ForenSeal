@@ -1,6 +1,5 @@
 # ForenSeal
 
-# ForenSeal
 ### Digital Forensic Evidence Protection System
 
 ## 1. Overview
