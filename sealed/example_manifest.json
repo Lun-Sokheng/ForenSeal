@@ -1,0 +1,9 @@
+{
+    "case_id": "CASE-001",
+    "evidence_id": "EVD-001",
+    "collector": "Sokheng",
+    "path": "example.txt",
+    "sha-256": "cccd8e818188484995c41587c6706c7735c636a10c8e282e413525b238761b33",
+    "size_bytes": 91,
+    "record_utc": "2026-12-17T14:52:41+00:00"
+}

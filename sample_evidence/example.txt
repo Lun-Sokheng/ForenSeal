@@ -1,1 +1,2 @@
-This is my second forensic evidence.
+This is a test evidence file for ForenSeal.
+This file will be hashed and digitally signed.

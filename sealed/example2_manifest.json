@@ -1,0 +1,9 @@
+{
+    "case_id": "CASE-001",
+    "evidence_id": "EVD-002",
+    "collector": "Heng",
+    "path": "example2.txt",
+    "sha-256": "975c70f493a320a0caf016d3f5a08ce6373eae12c9d5092d09e8749a09518158",
+    "size_bytes": 50,
+    "record_utc": "2026-12-20T06:42:00+00:00"
+}

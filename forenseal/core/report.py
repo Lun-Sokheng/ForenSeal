@@ -12,19 +12,19 @@ def generate_verification_report(
     failure_reason=None
 ):
 
-
-
     verification_time = datetime.now(timezone.utc).isoformat()
-    
+      
     if not sha256_result or signature_result == "INVALID":
         overall_status = "FAIL"
 
     elif signature_result == "PENDING":
         overall_status = "PENDING"
-    
-    else:
+
+    elif signature_result == "VALID":
         overall_status = "PASS"
-    
+
+    else:
+        overall_status = "FAIL"
 
     report = { 
          "evidence_id": evidence_id,

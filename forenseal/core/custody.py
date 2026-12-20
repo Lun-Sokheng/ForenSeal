@@ -79,7 +79,6 @@ def verify_custody(log_path=None):
 
         record = records[index]
 
-        
         if index == 0:
             if record["previous_hash"] is not None:
                 return False
@@ -89,7 +88,6 @@ def verify_custody(log_path=None):
             if record["previous_hash"] != previous_record["record_hash"]:
                 return False
 
-      
         stored_hash = record["record_hash"]
 
         event = record.copy()

@@ -1,0 +1,10 @@
+{
+    "evidence_id": "EVD-002",
+    "case_id": "CASE-001",
+    "filename": "example2.txt",
+    "sha256_verification": true,
+    "digital_signature_verification": "VALID",
+    "overall_status": "PASS",
+    "verification_timestamp": "2026-12-20T06:42:46.245006+00:00",
+    "failure_reason": null
+}
